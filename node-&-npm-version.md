@@ -13,7 +13,9 @@ Delete old nodejs and npm
 `sudo apt purge -y nodejs npm`
 
 Create symbolic link
+
 `sudo ln -sf /usr/local/bin/node /usr/bin/node`
+
 `sudo ln -sf /usr/local/bin/npm /usr/bin/npm`
 
 Check your node & npm version
