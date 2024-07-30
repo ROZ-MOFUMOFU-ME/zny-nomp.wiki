@@ -8,7 +8,7 @@ I'm sure it works on node & npm
 
 `sudo npm install n -g`
 
-### Install node & npm
+### Install node and npm
 
 `sudo n stable`
 
